@@ -1,27 +1,17 @@
-<svg xmlns='http://www.w3.org/2000/svg' width='800' height='320' viewBox='0 0 800 320' role='img'><style>
+<svg xmlns='http://www.w3.org/2000/svg' width='800' height='230' viewBox='0 0 800 230' role='img'><style>
 .ink{fill:#F2F2ED;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif}
 .mut{fill:#A7A9B0;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif}
 .mono{fill:#A7A9B0;font-family:'SF Mono',Consolas,Menlo,monospace}
-.ln{stroke:#F2F2ED;stroke-opacity:.16;fill:none}
-.accln{stroke:#7AA2FF;fill:none}
-@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-@keyframes draw{from{stroke-dashoffset:900}to{stroke-dashoffset:0}}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
-@keyframes beam{to{stroke-dashoffset:-1200}}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes draw{from{stroke-dashoffset:1100}to{stroke-dashoffset:0}}
 @keyframes marq{from{transform:translateX(0)}to{transform:translateX(-1200px)}}
-@keyframes flow{to{stroke-dashoffset:-28}}
-.r1{animation:rise .8s .1s both}.r2{animation:rise .8s .35s both}.r3{animation:rise .8s .6s both}.r4{animation:rise .8s .85s both}
-.draw{stroke-dasharray:900;animation:draw 2.6s ease both}
-.beam{stroke-dasharray:180 1020;animation:beam 5s linear infinite}
-.pulse{animation:pulse 1.8s infinite}
-.marq{animation:marq 28s linear infinite}
-.flow{stroke-dasharray:6 8;animation:flow 1.2s linear infinite}
-</style><rect width='800' height='320' fill='#0B0B0D'/>
-<line x1='0' y1='1' x2='800' y2='1' class='accln beam' stroke-width='2'/>
-<text x='36' y='66' class='ink r1' font-size='40' font-weight='700'>its-my-first-repository</text>
-<text x='36' y='102' class='mut r2' font-size='18'>The start of my Git and GitHub journey</text>
-<line x1='36' y1='126' x2='764' y2='126' class='ln'/>
-<g class='r1'><rect x='36' y='168' width='210' height='56' rx='8' fill='#17171B' stroke='#26262B'/><text x='141' y='203' text-anchor='middle' class='mono' font-size='16'>Git</text></g><line x1='246' y1='196' x2='274' y2='196' class='accln flow' stroke-width='2'/><g class='r2'><rect x='274' y='168' width='210' height='56' rx='8' fill='#17171B' stroke='#26262B'/><text x='379' y='203' text-anchor='middle' class='mono' font-size='16'>GitHub</text></g><line x1='484' y1='196' x2='512' y2='196' class='accln flow' stroke-width='2'/><g class='r3'><rect x='512' y='168' width='210' height='56' rx='8' fill='#17171B' stroke='#26262B'/><text x='617' y='203' text-anchor='middle' class='mono' font-size='16'>README</text></g>
-<text x='36' y='282' class='mono r4' font-size='15' letter-spacing='1'>VERSION CONTROL · DOCUMENTATION</text>
-<line x1='36' y1='300' x2='764' y2='300' class='ln'/>
+.r1{animation:rise .8s .1s both}.r2{animation:rise .8s .35s both}.r3{animation:rise .8s .6s both}
+.draw{stroke-dasharray:1100;animation:draw 2.2s ease both}
+.marq{animation:marq 30s linear infinite}
+</style><rect width='800' height='230' fill='#0B0B0D'/>
+<rect x='1' y='1' width='798' height='228' rx='12' fill='none' stroke='#2A2A2E'/>
+<text x='40' y='78' class='ink r1' font-size='34' font-weight='700'>its-my-first-repository</text>
+<text x='40' y='122' class='mut r2' font-size='19'>The start of my Git and GitHub journey.</text>
+<line x1='40' y1='150' x2='760' y2='150' stroke='#2A2A2E'/>
+<text x='40' y='192' class='mono r3' font-size='15' letter-spacing='1'>GIT · GITHUB · DOCUMENTATION</text>
 </svg>
