@@ -4,20 +4,26 @@
   <img src="assets/hero-light.svg" alt="Qasim Awan, JavaScript Developer in Islamabad, Pakistan. Building clean, practical and well-presented web projects." width="100%">
 </picture>
 
-[Email](mailto:qasimawanpk1@gmail.com) &nbsp; [Instagram](https://www.instagram.com/qasim_awan.786) &nbsp; [About](#about) &nbsp; [Projects](#projects) &nbsp; [Toolbox](#toolbox) &nbsp; [GitHub Activity](#github-activity) &nbsp; [Contact](#contact)
+<div align="center">
+
+[Email](mailto:qasimawanpk1@gmail.com) &nbsp;·&nbsp; [Instagram](https://www.instagram.com/qasim_awan.786) &nbsp;·&nbsp; [About](#about) &nbsp;·&nbsp; [Projects](#projects) &nbsp;·&nbsp; [Toolbox](#toolbox) &nbsp;·&nbsp; [GitHub Activity](#github-activity) &nbsp;·&nbsp; [Contact](#contact)
+
+</div>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/marquee-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/marquee-light.svg"><img src="assets/marquee-light.svg" alt="JavaScript, Git, GitHub, clean code, web projects, Islamabad, learning every day" width="100%"></picture>
 
-## About
+<a id="about"></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/heading-about-light.svg"><img src="assets/heading-about-light.svg" alt="About: who I am and what I am working on" width="100%"></picture>
 
-I am **Qasim Awan**, a JavaScript developer based in **Islamabad, Pakistan**, associated with **Inara Technologies**. I am focused on strengthening my JavaScript fundamentals, building practical projects, and presenting my work in a clean, professional way.
+I am **Qasim Awan**, a JavaScript developer based in **Islamabad, Pakistan**, associated with **Inara Technologies**. My current focus is on strong JavaScript fundamentals, practical projects, and a clean, professional GitHub workflow.
 
-- Building clean and useful web projects
-- Focused on JavaScript and modern development
-- Improving my Git and GitHub workflow
-- Learning, building and improving every day
+- **Currently building:** clean, useful web projects with JavaScript
+- **Currently learning:** modern JavaScript and better problem solving
+- **Currently improving:** Git, GitHub and how I present my work
 
-## Projects
+<a id="projects"></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/heading-projects-light.svg"><img src="assets/heading-projects-light.svg" alt="Projects: selected work from my GitHub" width="100%"></picture>
+
 
 <table>
 <tr>
@@ -40,8 +46,8 @@ Where my Git and GitHub journey started — learning version control, repositori
 <table>
 <tr>
 <td width="33%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-build-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-build-light.svg"><img src="assets/card-build-light.svg" alt="Build: JavaScript, web projects, modern development" width="100%"></picture></td>
-<td width="33%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-tools-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-tools-light.svg"><img src="assets/card-tools-light.svg" alt="Tools: Git, GitHub, VS Code" width="100%"></picture></td>
-<td width="33%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-focus-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-focus-light.svg"><img src="assets/card-focus-light.svg" alt="Focus: clean code, problem solving, professional presentation" width="100%"></picture></td>
+<td width="33%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-tools-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-tools-light.svg"><img src="assets/card-tools-light.svg" alt="Tools: Git, GitHub, code editor" width="100%"></picture></td>
+<td width="33%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-focus-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-focus-light.svg"><img src="assets/card-focus-light.svg" alt="Focus: clean code, problem solving, professional work" width="100%"></picture></td>
 </tr>
 </table>
 
@@ -53,12 +59,12 @@ Where my Git and GitHub journey started — learning version control, repositori
 </div>
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=qasimawan7864&show_icons=true&hide_border=true&bg_color=111827&title_color=D4AF37&icon_color=4ADE80&text_color=E5E7EB&count_private=true" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=qasimawan7864&layout=compact&hide_border=true&bg_color=111827&title_color=D4AF37&icon_color=4ADE80&text_color=E5E7EB" alt="Most used languages" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=qasimawan7864&show_icons=true&hide_border=true&bg_color=111827&title_color=D4AF37&icon_color=4ADE80&text_color=E5E7EB&count_private=true" alt="GitHub statistics" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=qasimawan7864&layout=compact&hide_border=true&bg_color=111827&title_color=D4AF37&icon_color=4ADE80&text_color=E5E7EB" alt="Most used languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=qasimawan7864&hide_border=true&background=111827&ring=D4AF37&fire=D4AF37&currStreakLabel=E5E7EB&sideLabels=E5E7EB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" alt="Contribution streak" />
+  <img width="72%" src="https://streak-stats.demolab.com?user=qasimawan7864&hide_border=true&background=111827&ring=D4AF37&fire=D4AF37&currStreakLabel=E5E7EB&sideLabels=E5E7EB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" alt="Contribution streak" />
 </div>
 
 <a id="contact"></a>

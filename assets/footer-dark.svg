@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230">
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#15803D"/><stop offset=".55" stop-color="#14532D"/><stop offset="1" stop-color="#111827"/></linearGradient></defs>
-<style>.t{font:700 42px 'Segoe UI',Inter,Arial,sans-serif;fill:#FFFFFF}.s{font:400 23px 'Segoe UI',Inter,Arial,sans-serif;fill:#D1FAE5}.line{stroke-dasharray:520;stroke-dashoffset:520;animation:draw 2s ease forwards}@keyframes draw{to{stroke-dashoffset:0}}.float{animation:float 7s ease-in-out infinite}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}</style>
-<rect width="1200" height="220" rx="24" fill="url(#g)"/>
-<g opacity=".16" fill="none" stroke="#FFFFFF"><circle class="float" cx="1080" cy="30" r="120"/><circle class="float" cx="90" cy="220" r="90"/></g>
-<text class="t" x="600" y="92" text-anchor="middle">Open to learning, collaboration</text>
-<text class="t" x="600" y="142" text-anchor="middle">and new opportunities.</text>
-<path class="line" d="M340 172 H860" stroke="#D4AF37" stroke-width="5" stroke-linecap="round"/>
-<text class="s" x="600" y="204" text-anchor="middle">Qasim Awan · Islamabad, Pakistan</text>
+<style>.t{font:700 40px 'Segoe UI',Inter,Arial,sans-serif;fill:#FFFFFF}.s{font:400 22px 'Segoe UI',Inter,Arial,sans-serif;fill:#D1FAE5}.line{stroke-dasharray:520;stroke-dashoffset:520;animation:draw 2s ease forwards}@keyframes draw{to{stroke-dashoffset:0}}.float{animation:float 7s ease-in-out infinite}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}</style>
+<rect width="1200" height="230" rx="24" fill="url(#g)"/>
+<g opacity=".16" fill="none" stroke="#FFFFFF"><circle class="float" cx="1080" cy="25" r="115"/><circle class="float" cx="85" cy="230" r="85"/></g>
+<text class="t" x="600" y="84" text-anchor="middle">Open to learning, collaboration</text>
+<text class="t" x="600" y="134" text-anchor="middle">and new opportunities.</text>
+<path class="line" d="M340 164 H860" stroke="#D4AF37" stroke-width="5" stroke-linecap="round"/>
+<text class="s" x="600" y="200" text-anchor="middle">Qasim Awan · Islamabad, Pakistan</text>
 </svg>
