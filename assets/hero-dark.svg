@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Qasim Awan">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#111827"/><stop offset=".55" stop-color="#14532D"/><stop offset="1" stop-color="#15803D"/>
+<animate attributeName="x2" values="1;.85;1" dur="8s" repeatCount="indefinite"/>
+</linearGradient>
+</defs>
+<style>
+.title{font:700 72px 'Segoe UI',Inter,Arial,sans-serif;fill:#FFFFFF;letter-spacing:1px;animation:rise 1.2s ease both}
+.sub{font:600 30px 'Segoe UI',Inter,Arial,sans-serif;fill:#D1FAE5;animation:rise 1.2s .25s ease both}
+.tag{font:400 22px 'Segoe UI',Inter,Arial,sans-serif;fill:#E5E7EB;animation:rise 1.2s .5s ease both}
+.small{font:600 17px 'Segoe UI',Inter,Arial,sans-serif;fill:#D4AF37;letter-spacing:4px;animation:rise 1.2s .1s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+.float{animation:float 6s ease-in-out infinite}
+.float2{animation:float 8s ease-in-out infinite reverse}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-18px)}}
+.line{stroke-dasharray:520;stroke-dashoffset:520;animation:draw 2s .6s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+</style>
+<rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+<g opacity=".18" fill="none" stroke="#FFFFFF">
+<circle class="float" cx="1040" cy="70" r="120"/><circle class="float2" cx="1120" cy="300" r="170"/>
+<circle class="float" cx="930" cy="300" r="55"/>
+</g>
+<g fill="#D4AF37"><circle class="pulse" cx="92" cy="78" r="6"/><circle class="pulse" cx="1080" cy="120" r="5"/><circle class="pulse" cx="1010" cy="270" r="4"/></g>
+<text class="small" x="90" y="88">HELLO, I AM</text>
+<text class="title" x="86" y="168">Qasim Awan</text>
+<path class="line" d="M92 196 H612" stroke="#D4AF37" stroke-width="5" stroke-linecap="round"/>
+<text class="sub" x="90" y="248">JavaScript Developer · Islamabad, Pakistan</text>
+<text class="tag" x="90" y="292">Building clean, practical and well-presented web projects.</text>
+<text class="tag" x="90" y="326" opacity=".85">Associated with Inara Technologies</text>
+<g transform="translate(930 118)">
+<rect width="170" height="124" rx="18" fill="#111827" opacity=".28"/>
+<text x="85" y="78" text-anchor="middle" font-family="Consolas,monospace" font-size="54" font-weight="700" fill="#FFFFFF">&lt;/&gt;</text>
+</g>
+</svg>
