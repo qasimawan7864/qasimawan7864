@@ -34,15 +34,19 @@ Where my Git and GitHub journey started — learning version control, repositori
 </tr>
 </table>
 
-## Toolbox
+<a id="toolbox"></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-toolbox-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/heading-toolbox-light.svg"><img src="assets/heading-toolbox-light.svg" alt="Toolbox: what I build with, and how I work" width="100%"></picture>
 
-| Build | Tools | Focus |
-|---|---|---|
-| JavaScript | Git | Clean, maintainable code |
-| Web projects | GitHub | Practical problem solving |
-| Modern development | VS Code | Professional presentation |
+<table>
+<tr>
+<td width="33%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-build-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-build-light.svg"><img src="assets/card-build-light.svg" alt="Build: JavaScript, web projects, modern development" width="100%"></picture></td>
+<td width="33%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-tools-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-tools-light.svg"><img src="assets/card-tools-light.svg" alt="Tools: Git, GitHub, VS Code" width="100%"></picture></td>
+<td width="33%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-focus-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-focus-light.svg"><img src="assets/card-focus-light.svg" alt="Focus: clean code, problem solving, professional presentation" width="100%"></picture></td>
+</tr>
+</table>
 
-## GitHub Activity
+<a id="github-activity"></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-activity-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/heading-activity-light.svg"><img src="assets/heading-activity-light.svg" alt="GitHub Activity: contribution graph, stats and streak" width="100%"></picture>
 
 <div align="center">
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=qasimawan7864&bg_color=111827&color=E5E7EB&line=22C55E&point=D4AF37&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Animated contribution activity graph" width="100%">
@@ -57,8 +61,11 @@ Where my Git and GitHub journey started — learning version control, repositori
   <img src="https://streak-stats.demolab.com?user=qasimawan7864&hide_border=true&background=111827&ring=D4AF37&fire=D4AF37&currStreakLabel=E5E7EB&sideLabels=E5E7EB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" alt="Contribution streak" />
 </div>
 
-## Contact
+<a id="contact"></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg"><img src="assets/footer-light.svg" alt="Open to learning, collaboration and new opportunities. Qasim Awan, Islamabad, Pakistan" width="100%"></picture>
 
-Open to learning, collaboration and new opportunities. Islamabad, Pakistan.
+<div align="center">
 
-[Email](mailto:qasimawanpk1@gmail.com) &nbsp; [Instagram](https://www.instagram.com/qasim_awan.786)
+[Email](mailto:qasimawanpk1@gmail.com) &nbsp;·&nbsp; [Instagram](https://www.instagram.com/qasim_awan.786) &nbsp;·&nbsp; Islamabad, Pakistan
+
+</div>
