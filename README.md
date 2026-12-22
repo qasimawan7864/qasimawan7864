@@ -55,16 +55,16 @@ Where my Git and GitHub journey started — learning version control, repositori
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-activity-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/heading-activity-light.svg"><img src="assets/heading-activity-light.svg" alt="GitHub Activity: contribution graph, stats and streak" width="100%"></picture>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=qasimawan7864&bg_color=111827&color=E5E7EB&line=22C55E&point=D4AF37&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Animated contribution activity graph" width="100%">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=qasimawan7864&bg_color=0B0B0D&color=F2F2ED&line=7AA2FF&point=F2F2ED&area=false&hide_border=true&custom_title=Contribution%20Activity"><img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=qasimawan7864&bg_color=FFFFFF&color=141417&line=2F5FE8&point=141417&area=false&hide_border=true&custom_title=Contribution%20Activity" alt="Animated contribution activity graph" width="100%"></picture>
 </div>
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=qasimawan7864&show_icons=true&hide_border=true&bg_color=111827&title_color=D4AF37&icon_color=4ADE80&text_color=E5E7EB&count_private=true" alt="GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=qasimawan7864&layout=compact&hide_border=true&bg_color=111827&title_color=D4AF37&icon_color=4ADE80&text_color=E5E7EB" alt="Most used languages" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=qasimawan7864&show_icons=true&hide_border=true&bg_color=0B0B0D&title_color=F2F2ED&icon_color=7AA2FF&text_color=A7A9B0&count_private=true"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=qasimawan7864&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=141417&icon_color=2F5FE8&text_color=5C5F66&count_private=true" alt="GitHub statistics" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=qasimawan7864&layout=compact&hide_border=true&bg_color=0B0B0D&title_color=F2F2ED&icon_color=7AA2FF&text_color=A7A9B0"><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=qasimawan7864&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=141417&icon_color=2F5FE8&text_color=5C5F66" alt="Most used languages" /></picture>
 </div>
 
 <div align="center">
-  <img width="72%" src="https://streak-stats.demolab.com?user=qasimawan7864&hide_border=true&background=111827&ring=D4AF37&fire=D4AF37&currStreakLabel=E5E7EB&sideLabels=E5E7EB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" alt="Contribution streak" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=qasimawan7864&hide_border=true&background=0B0B0D&ring=7AA2FF&fire=7AA2FF&currStreakLabel=F2F2ED&sideLabels=F2F2ED&currStreakNum=F2F2ED&sideNums=F2F2ED&dates=A7A9B0"><img width="72%" src="https://streak-stats.demolab.com?user=qasimawan7864&hide_border=true&background=FFFFFF&ring=2F5FE8&fire=2F5FE8&currStreakLabel=141417&sideLabels=141417&currStreakNum=141417&sideNums=141417&dates=5C5F66" alt="Contribution streak" /></picture>
 </div>
 
 <a id="contact"></a>
