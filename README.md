@@ -54,7 +54,7 @@ I am Qasim Awan, a developer based in Islamabad, Pakistan, associated with Inara
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=qasimawan7864&bg_color=111827&color=E5E7EB&line=22C55E&point=D4AF37&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Animated contribution activity graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=qasimawan7864&bg_color=111827&color=E5E7EB&line=22C55E&point=D4AF37&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Animated contribution activity graph" />
 </div>
 
 <div align="center">
